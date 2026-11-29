@@ -1,26 +1,22 @@
 {
-  "week": "2026-11-wk04",
-  "range": "Tue 11.24 – Sat 11.28",
-  "updated": "2026-11-23",
+  "week": "2026-12-wk01",
+  "range": "Tue 12.01 – Sun 12.06",
+  "updated": "2026-11-29",
   "days": [
     {
       "key": "TUE",
       "day": "Tuesday",
-      "date": "11.24",
-      "iso": "2026-11-24",
+      "date": "12.01",
+      "iso": "2026-12-01",
       "headline": "TiempOmo Run Club",
-      "sub": "Tacos by Prime Time Meats",
+      "sub": "Rain or shine",
       "subStyle": "mono",
-      "photo": "photos/2026-11-24-tiempomo-run-club-palm-radio-omo-mercado-upland.jpg",
-      "alt": "TiempOmo run club runners crossing the street at night in a red motion blur, Omo Mercado in Upland",
+      "photo": "photos/2026-12-01-tiempomo-run-club-omo-mercado-upland.jpg",
+      "alt": "TiempOmo run club crew posing under the Omo Mercado sign after the Tuesday night run in Upland",
       "focus": "50% 50%",
       "open": "5–11",
       "callout": "",
       "details": [
-        [
-          "DJ set by",
-          "Palm Radio"
-        ],
         [
           "Run",
           "at 6:30 · all ages"
@@ -30,28 +26,36 @@
           "· Inside Omo 21+"
         ],
         [
-          "In house",
-          "· $5 off every bottle"
+          "BYOF",
+          "· No food vendor"
+        ],
+        [
+          "Use public parking",
+          ""
         ]
       ],
-      "start": "2026-11-24T18:30:00-08:00",
-      "end": "2026-11-24T23:00:00-08:00",
-      "description": "TiempOmo Run Club at Omo Mercado in Upland on Tuesday, November 24: run at 6:30, tacos by Prime Time Meats, and a DJ set by Palm Radio, with $5 off every bottle in house."
+      "start": "2026-12-01T18:30:00-08:00",
+      "end": "2026-12-01T23:00:00-08:00",
+      "description": "TiempOmo Run Club at Omo Mercado in Upland on Tuesday, December 1: the run starts at 6:30, rain or shine, then the bar is open. BYOF, no food vendor."
     },
     {
       "key": "WED",
       "day": "Wednesday",
-      "date": "11.25",
-      "iso": "2026-11-25",
-      "headline": "Flights & Burgers",
-      "sub": "Wagyu Smash Burgers by Heavy Duty",
+      "date": "12.02",
+      "iso": "2026-12-02",
+      "headline": "Cinema & Flights",
+      "sub": "The Matrix (1999)",
       "subStyle": "mono",
-      "photo": "photos/2026-11-25-flights-and-burgers-heavy-duty-omo-mercado-upland.jpg",
-      "alt": "A natural wine flight of four glasses on a wood tray in late sun at Omo Mercado in Upland",
-      "focus": "50% 55%",
+      "photo": "photos/2026-12-02-cinema-and-flights-the-matrix-omo-mercado-upland.jpg",
+      "alt": "Neo stopping bullets mid-air, the film still for Cinema & Flights movie night at Omo Mercado in Upland",
+      "focus": "50% 50%",
       "open": "5–11",
-      "callout": "Flights all day",
+      "callout": "The Matrix 1999",
       "details": [
+        [
+          "Cinema",
+          "at 8 · free admission + popcorn"
+        ],
         [
           "Flights",
           "$20 · $15 Club Omo"
@@ -59,96 +63,115 @@
         [
           "Happy hour",
           "until 6"
-        ],
-        [
-          "In house",
-          "· $5 off every bottle"
         ]
       ],
-      "start": "2026-11-25T17:00:00-08:00",
-      "end": "2026-11-25T23:00:00-08:00",
-      "description": "Natural wine flights and wagyu smash burgers by Heavy Duty at Omo Mercado in Upland on Wednesday, November 25, the night before Thanksgiving. Flights $20, $15 for Club Omo, happy hour until 6."
+      "start": "2026-12-02T20:00:00-08:00",
+      "end": "2026-12-02T23:00:00-08:00",
+      "description": "Cinema & Flights at Omo Mercado in Upland on Wednesday, December 2: free screening of The Matrix (1999) at 8 with free popcorn, natural wine flights $20 or $15 for Club Omo."
     },
     {
       "key": "THU",
       "day": "Thursday",
-      "date": "11.26",
-      "iso": "2026-11-26",
-      "headline": "Closed for Thanksgiving",
-      "sub": "Grateful for this neighborhood",
-      "subStyle": "lydian",
-      "photo": "photos/2026-11-26-closed-for-thanksgiving-omo-mercado-upland.jpg",
-      "alt": "Natural wine bottles lined up on a wood counter against a cream wall at Omo Mercado in Upland",
-      "focus": "50% 70%",
-      "open": "",
-      "callout": "Closed",
+      "date": "12.03",
+      "iso": "2026-12-03",
+      "headline": "Street Tacos y Spritz",
+      "sub": "Tacos by Prime Time Meats",
+      "subStyle": "mono",
+      "photo": "photos/2026-12-03-street-tacos-spritz-prime-time-meats-omo-mercado-upland.jpg",
+      "alt": "Street tacos from Prime Time Meats with a spritz on a green tile table at Omo Mercado in Upland",
+      "focus": "50% 50%",
+      "open": "5–11",
+      "callout": "Tacos at 6PM",
       "details": [
         [
-          "Back Friday",
-          "for Slow Down"
+          "$10 spritz",
+          "· $8 NA"
+        ],
+        [
+          "Happy hour",
+          "until 6"
         ]
       ],
-      "start": "2026-11-26T00:00:00-08:00",
-      "end": "2026-11-26T23:59:00-08:00",
-      "description": "Omo Mercado in Upland is closed on Thursday, November 26 for Thanksgiving and reopens Friday."
+      "start": "2026-12-03T18:00:00-08:00",
+      "end": "2026-12-03T23:00:00-08:00",
+      "description": "Street tacos by Prime Time Meats from 6PM and $10 spritz all night ($8 NA) at Omo Mercado in Upland on Thursday, December 3."
     },
     {
       "key": "FRI",
       "day": "Friday",
-      "date": "11.27",
-      "iso": "2026-11-27",
-      "headline": "Slow Down: Friendsgiving Edition",
-      "sub": "An R&B singalong and wine type of vibe",
+      "date": "12.04",
+      "iso": "2026-12-04",
+      "headline": "DJ Set by DJ Chez",
+      "sub": "Pizza by Zavalas Pies",
       "subStyle": "mono",
-      "photo": "photos/2026-11-27-slow-down-friendsgiving-omo-mercado-upland.jpg",
-      "alt": "A packed room singing along at Slow Down at Omo Mercado in Upland under paper lanterns and a disco ball",
-      "focus": "20% 50%",
-      "open": "7–11",
-      "callout": "Ticketed",
+      "photo": "photos/2026-12-04-dj-chez-zavalas-pies-omo-mercado-upland.jpg",
+      "alt": "DJ Chez mixing under red light for a DJ set at Omo Mercado in Upland",
+      "focus": "50% 50%",
+      "open": "5–11",
+      "callout": "DJ at 7PM",
       "details": [
         [
-          "Ticketed event",
-          "· Closed to public"
-        ],
-        [
-          "Tickets",
-          "checked at the door"
+          "Happy hour",
+          "until 6"
         ]
       ],
-      "start": "2026-11-27T19:00:00-08:00",
-      "end": "2026-11-27T23:00:00-08:00",
-      "description": "Slow Down Friendsgiving Edition, a ticketed R&B singalong and natural wine night at Omo Mercado in Upland on Friday, November 27, 7 to 11PM. Closed to the public."
+      "start": "2026-12-04T19:00:00-08:00",
+      "end": "2026-12-04T23:00:00-08:00",
+      "description": "DJ set by DJ Chez at Omo Mercado in Upland on Friday, December 4, starting at 7PM, with pizza by Zavalas Pies and natural wine at the bar."
     },
     {
       "key": "SAT",
       "day": "Saturday",
-      "date": "11.28",
-      "iso": "2026-11-28",
-      "headline": "Small Business Saturday",
-      "sub": "Holiday bottle sale",
-      "subStyle": "mono",
-      "photo": "photos/2026-11-28-small-business-saturday-bottle-sale-omo-mercado-upland.jpg",
-      "alt": "Natural wine bottles with Omo Mercado hang tags on the bottle shop shelf in Upland",
-      "focus": "50% 60%",
+      "date": "12.05",
+      "iso": "2026-12-05",
+      "headline": "House Party",
+      "sub": "Hosted by DJ Chemtrail",
+      "subStyle": "lydian",
+      "photo": "photos/2026-12-05-house-party-dj-chemtrail-omo-mercado-upland.jpg",
+      "alt": "DJ Chemtrail working the decks in red light for the 90s House Party at Omo Mercado in Upland",
+      "focus": "50% 50%",
       "open": "5–11",
-      "callout": "Last day of the sale",
+      "callout": "Burgers at 6PM",
       "details": [
         [
-          "To go",
-          "· 10% off 1 · 15% off 2+ · 20% off 6+"
+          "90s house",
+          "+ techno"
         ],
         [
-          "In house",
-          "· $5 off every bottle"
+          "Wagyu smash burgers",
+          "by Heavy Duty"
         ],
         [
-          "BYOF",
-          "· No food vendor"
+          "Side room",
+          "reserved at 7"
         ]
       ],
-      "start": "2026-11-28T17:00:00-08:00",
-      "end": "2026-11-28T23:00:00-08:00",
-      "description": "Small Business Saturday at Omo Mercado in Upland on November 28, the last day of the holiday bottle sale: up to 20% off natural wine bottles to go and $5 off every bottle in house."
+      "start": "2026-12-05T18:00:00-08:00",
+      "end": "2026-12-05T23:00:00-08:00",
+      "description": "House Party at Omo Mercado in Upland on Saturday, December 5: DJ Chemtrail plays 90s house and techno, an ode to the dance floors of the 90s, with Heavy Duty wagyu smash burgers from 6PM."
+    },
+    {
+      "key": "SUN",
+      "day": "Sunday",
+      "date": "12.06",
+      "iso": "2026-12-06",
+      "headline": "Roma Residency",
+      "sub": "Coffee by Roma Coffee Collective",
+      "subStyle": "mono",
+      "photo": "photos/2026-12-06-roma-residency-omo-mercado-upland.jpg",
+      "alt": "Roma Coffee Collective espresso cart under a paper lantern at Omo Mercado in Upland",
+      "focus": "50% 50%",
+      "open": "9–1",
+      "callout": "All ages",
+      "details": [
+        [
+          "Coffee residency",
+          "9AM–1PM"
+        ]
+      ],
+      "start": "2026-12-06T09:00:00-08:00",
+      "end": "2026-12-06T13:00:00-08:00",
+      "description": "Roma Residency at Omo Mercado in Upland on Sunday, December 6: Roma Coffee Collective pours coffee from 9AM to 1PM. All ages."
     }
   ],
   "everyWeek": [
