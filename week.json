@@ -1,7 +1,7 @@
 {
   "week": "2026-12-wk01",
   "range": "Tue 12.01 – Sun 12.06",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "days": [
     {
       "key": "TUE",
@@ -140,10 +140,6 @@
         [
           "Wagyu smash burgers",
           "by Heavy Duty"
-        ],
-        [
-          "Side room",
-          "reserved at 7"
         ]
       ],
       "start": "2026-12-05T18:00:00-08:00",
