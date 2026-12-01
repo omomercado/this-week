@@ -8,35 +8,24 @@
       "day": "Tuesday",
       "date": "12.01",
       "iso": "2026-12-01",
-      "headline": "TiempOmo Run Club",
-      "sub": "Rain or shine",
+      "headline": "Closed Tonight",
+      "sub": "TiempOmo Run Club is canceled",
       "subStyle": "mono",
       "photo": "photos/2026-12-01-tiempomo-run-club-omo-mercado-upland.jpg",
-      "alt": "TiempOmo run club crew posing under the Omo Mercado sign after the Tuesday night run in Upland",
+      "alt": "TiempOmo run club crew under the Omo Mercado sign in Upland; Omo is closed Tuesday, December 1",
       "focus": "50% 50%",
-      "open": "5–11",
-      "callout": "",
+      "open": "",
+      "callout": "Closed",
       "details": [
         [
-          "Run",
-          "at 6:30 · all ages"
-        ],
-        [
-          "Bar open to public",
-          "· Inside Omo 21+"
-        ],
-        [
-          "BYOF",
-          "· No food vendor"
-        ],
-        [
-          "Use public parking",
-          ""
+          "Back tomorrow",
+          "for Cinema & Flights"
         ]
       ],
       "start": "2026-12-01T18:30:00-08:00",
       "end": "2026-12-01T23:00:00-08:00",
-      "description": "TiempOmo Run Club at Omo Mercado in Upland on Tuesday, December 1: the run starts at 6:30, rain or shine, then the bar is open. BYOF, no food vendor."
+      "description": "Omo Mercado in Upland is closed Tuesday, December 1, and TiempOmo Run Club is canceled. Back Wednesday for Cinema & Flights.",
+      "status": "cancelled"
     },
     {
       "key": "WED",

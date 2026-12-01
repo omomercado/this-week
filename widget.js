@@ -176,7 +176,7 @@
         name: d.headline + (d.sub && d.subStyle !== 'lydian' ? ' · ' + d.sub : '') + ' at Omo Mercado',
         description: d.description || '',
         startDate: d.start,
-        eventStatus: 'https://schema.org/EventScheduled',
+        eventStatus: d.status === 'cancelled' ? 'https://schema.org/EventCancelled' : 'https://schema.org/EventScheduled',
         eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
         location: VENUE,
         image: [BASE + d.photo],
