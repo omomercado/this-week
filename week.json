@@ -1,45 +1,56 @@
 {
-  "week": "2026-12-wk01",
-  "range": "Tue 12.01 – Sun 12.06",
-  "updated": "2026-12-01",
+  "week": "2026-12-wk02",
+  "range": "Tue 12.08 – Sat 12.12",
+  "updated": "2026-12-07",
   "days": [
     {
       "key": "TUE",
       "day": "Tuesday",
-      "date": "12.01",
-      "iso": "2026-12-01",
-      "headline": "Closed Tonight",
-      "sub": "TiempOmo Run Club is canceled",
+      "date": "12.08",
+      "iso": "2026-12-08",
+      "headline": "TiempOmo Run Club",
+      "sub": "On Running shoe demo",
       "subStyle": "mono",
-      "photo": "photos/2026-12-01-tiempomo-run-club-omo-mercado-upland.jpg",
-      "alt": "TiempOmo run club crew under the Omo Mercado sign in Upland; Omo is closed Tuesday, December 1",
+      "photo": "photos/2026-12-08-tiempomo-run-club-on-running-heavy-duty-omo-mercado-upland.jpg",
+      "alt": "TiempOmo runners crossing under a red light at night in Upland, Omo Mercado run club",
       "focus": "50% 50%",
-      "open": "",
-      "callout": "Closed",
+      "open": "5–11",
+      "callout": "",
       "details": [
         [
-          "Back tomorrow",
-          "for Cinema & Flights"
+          "Run",
+          "at 6:30 · all ages"
+        ],
+        [
+          "Bar open to public",
+          "· Inside Omo 21+"
+        ],
+        [
+          "Wagyu smash burgers",
+          "by Heavy Duty"
+        ],
+        [
+          "DJ sets",
+          "· Use public parking"
         ]
       ],
-      "start": "2026-12-01T18:30:00-08:00",
-      "end": "2026-12-01T23:00:00-08:00",
-      "description": "Omo Mercado in Upland is closed Tuesday, December 1, and TiempOmo Run Club is canceled. Back Wednesday for Cinema & Flights.",
-      "status": "cancelled"
+      "start": "2026-12-08T18:30:00-08:00",
+      "end": "2026-12-08T23:00:00-08:00",
+      "description": "TiempOmo run club at Omo Mercado in Upland on Tuesday, December 8: run at 6:30 with an On Running shoe demo, Wagyu Smash Burgers by Heavy Duty, and DJ sets after."
     },
     {
       "key": "WED",
       "day": "Wednesday",
-      "date": "12.02",
-      "iso": "2026-12-02",
+      "date": "12.09",
+      "iso": "2026-12-09",
       "headline": "Cinema & Flights",
-      "sub": "The Matrix (1999)",
+      "sub": "Batman Returns (1992)",
       "subStyle": "mono",
-      "photo": "photos/2026-12-02-cinema-and-flights-the-matrix-omo-mercado-upland.jpg",
-      "alt": "Neo stopping bullets mid-air, the film still for Cinema & Flights movie night at Omo Mercado in Upland",
+      "photo": "photos/2026-12-09-cinema-and-flights-batman-returns-omo-mercado-upland.jpg",
+      "alt": "Catwoman and the Penguin in Batman Returns (1992), the free movie night at Omo Mercado in Upland",
       "focus": "50% 50%",
       "open": "5–11",
-      "callout": "The Matrix 1999",
+      "callout": "Batman Returns 1992",
       "details": [
         [
           "Cinema",
@@ -54,109 +65,94 @@
           "until 6"
         ]
       ],
-      "start": "2026-12-02T20:00:00-08:00",
-      "end": "2026-12-02T23:00:00-08:00",
-      "description": "Cinema & Flights at Omo Mercado in Upland on Wednesday, December 2: free screening of The Matrix (1999) at 8 with free popcorn, natural wine flights $20 or $15 for Club Omo."
+      "start": "2026-12-09T20:00:00-08:00",
+      "end": "2026-12-09T23:00:00-08:00",
+      "description": "Cinema & Flights at Omo Mercado in Upland on Wednesday, December 9: free screening of Batman Returns (1992) at 8 with free popcorn, natural wine flights $20 or $15 for Club Omo."
     },
     {
       "key": "THU",
       "day": "Thursday",
-      "date": "12.03",
-      "iso": "2026-12-03",
-      "headline": "Street Tacos y Spritz",
-      "sub": "Tacos by Prime Time Meats",
-      "subStyle": "mono",
-      "photo": "photos/2026-12-03-street-tacos-spritz-prime-time-meats-omo-mercado-upland.jpg",
-      "alt": "Street tacos from Prime Time Meats with a spritz on a green tile table at Omo Mercado in Upland",
+      "date": "12.10",
+      "iso": "2026-12-10",
+      "headline": "Holiday Jazz Night",
+      "sub": "Live jazz by Sweet Honey",
+      "subStyle": "lydian",
+      "photo": "photos/2026-12-10-holiday-jazz-night-sweet-honey-omo-mercado-upland.jpg",
+      "alt": "Holiday Jazz Night in the side room at Omo Mercado in Upland, live jazz by Sweet Honey",
       "focus": "50% 50%",
       "open": "5–11",
-      "callout": "Tacos at 6PM",
+      "callout": "Jazz at 7PM",
       "details": [
+        [
+          "In the side room",
+          "· 7PM"
+        ],
         [
           "$10 spritz",
           "· $8 NA"
         ],
         [
-          "Happy hour",
-          "until 6"
+          "BYOF",
+          "· No Food Vendor"
         ]
       ],
-      "start": "2026-12-03T18:00:00-08:00",
-      "end": "2026-12-03T23:00:00-08:00",
-      "description": "Street tacos by Prime Time Meats from 6PM and $10 spritz all night ($8 NA) at Omo Mercado in Upland on Thursday, December 3."
+      "start": "2026-12-10T19:00:00-08:00",
+      "end": "2026-12-10T23:00:00-08:00",
+      "description": "Holiday Jazz Night at Omo Mercado in Upland on Thursday, December 10: live jazz by Sweet Honey in the side room at 7, $10 spritz all night, BYOF."
     },
     {
       "key": "FRI",
       "day": "Friday",
-      "date": "12.04",
-      "iso": "2026-12-04",
-      "headline": "DJ Set by DJ Chez",
+      "date": "12.11",
+      "iso": "2026-12-11",
+      "headline": "Vinyl Set by DJ Papa Trebizo",
       "sub": "Pizza by Zavalas Pies",
       "subStyle": "mono",
-      "photo": "photos/2026-12-04-dj-chez-zavalas-pies-omo-mercado-upland.jpg",
-      "alt": "DJ Chez mixing under red light for a DJ set at Omo Mercado in Upland",
+      "photo": "photos/2026-12-11-vinyl-set-dj-papa-trebizo-zavalas-pies-omo-mercado-upland.jpg",
+      "alt": "DJ Papa Trebizo on the decks under red light at Omo Mercado in Upland",
       "focus": "50% 50%",
       "open": "5–11",
-      "callout": "DJ at 7PM",
+      "callout": "Vinyl at 7PM",
       "details": [
+        [
+          "All vinyl",
+          "· from 7"
+        ],
         [
           "Happy hour",
           "until 6"
         ]
       ],
-      "start": "2026-12-04T19:00:00-08:00",
-      "end": "2026-12-04T23:00:00-08:00",
-      "description": "DJ set by DJ Chez at Omo Mercado in Upland on Friday, December 4, starting at 7PM, with pizza by Zavalas Pies and natural wine at the bar."
+      "start": "2026-12-11T19:00:00-08:00",
+      "end": "2026-12-11T23:00:00-08:00",
+      "description": "Vinyl DJ set by DJ Papa Trebizo at Omo Mercado in Upland on Friday, December 11, starting at 7, with pizza by Zavalas Pies and natural wine at the bar."
     },
     {
       "key": "SAT",
       "day": "Saturday",
-      "date": "12.05",
-      "iso": "2026-12-05",
-      "headline": "House Party",
-      "sub": "Hosted by DJ Chemtrail",
+      "date": "12.12",
+      "iso": "2026-12-12",
+      "headline": "City Pop Night",
+      "sub": "Vinyl set by Phil Mateo",
       "subStyle": "lydian",
-      "photo": "photos/2026-12-05-house-party-dj-chemtrail-omo-mercado-upland.jpg",
-      "alt": "DJ Chemtrail working the decks in red light for the 90s House Party at Omo Mercado in Upland",
+      "photo": "photos/2026-12-12-city-pop-night-phil-mateo-ryoji-kajikawa-omo-mercado-upland.jpg",
+      "alt": "Phil Mateo behind the turntables with a crate of records, City Pop Night at Omo Mercado in Upland",
       "focus": "50% 50%",
       "open": "5–11",
-      "callout": "Burgers at 6PM",
+      "callout": "Vinyl at 7PM",
       "details": [
         [
-          "90s house",
-          "+ techno"
+          "Japanese city pop",
+          "on vinyl"
         ],
         [
-          "Wagyu smash burgers",
-          "by Heavy Duty"
+          "Yakitori",
+          "by Ryoji Kajikawa"
         ]
       ],
-      "start": "2026-12-05T18:00:00-08:00",
-      "end": "2026-12-05T23:00:00-08:00",
-      "description": "House Party at Omo Mercado in Upland on Saturday, December 5: DJ Chemtrail plays 90s house and techno, an ode to the dance floors of the 90s, with Heavy Duty wagyu smash burgers from 6PM."
-    },
-    {
-      "key": "SUN",
-      "day": "Sunday",
-      "date": "12.06",
-      "iso": "2026-12-06",
-      "headline": "Roma Residency",
-      "sub": "Coffee by Roma Coffee Collective",
-      "subStyle": "mono",
-      "photo": "photos/2026-12-06-roma-residency-omo-mercado-upland.jpg",
-      "alt": "Roma Coffee Collective espresso cart under a paper lantern at Omo Mercado in Upland",
-      "focus": "50% 50%",
-      "open": "9–1",
-      "callout": "All ages",
-      "details": [
-        [
-          "Coffee residency",
-          "9AM–1PM"
-        ]
-      ],
-      "start": "2026-12-06T09:00:00-08:00",
-      "end": "2026-12-06T13:00:00-08:00",
-      "description": "Roma Residency at Omo Mercado in Upland on Sunday, December 6: Roma Coffee Collective pours coffee from 9AM to 1PM. All ages."
+      "start": "2026-12-12T19:00:00-08:00",
+      "end": "2026-12-12T23:00:00-08:00",
+      "description": "City Pop Night at Omo Mercado in Upland on Saturday, December 12: Japanese city pop on vinyl by Phil Mateo from 7, with yakitori by Ryoji Kajikawa."
     }
   ],
   "everyWeek": [
