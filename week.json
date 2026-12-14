@@ -1,158 +1,162 @@
 {
-  "week": "2026-12-wk02",
-  "range": "Tue 12.08 – Sat 12.12",
-  "updated": "2026-12-07",
+  "week": "2026-12-wk03",
+  "range": "Tue 12.15 – Sat 12.19",
+  "updated": "2026-12-14",
   "days": [
     {
       "key": "TUE",
       "day": "Tuesday",
-      "date": "12.08",
-      "iso": "2026-12-08",
-      "headline": "TiempOmo Run Club",
-      "sub": "On Running shoe demo",
+      "date": "12.15",
+      "iso": "2026-12-15",
+      "headline": "TiempOmo Ugly Sweater Run",
+      "sub": "Tacos by Prime Time Tacos",
       "subStyle": "mono",
-      "photo": "photos/2026-12-08-tiempomo-run-club-on-running-heavy-duty-omo-mercado-upland.jpg",
-      "alt": "TiempOmo runners crossing under a red light at night in Upland, Omo Mercado run club",
+      "photo": "photos/2026-12-15-tiempomo-ugly-sweater-run-toy-drive-omo-mercado-upland.jpg",
+      "alt": "TiempOmo runners crossing under a red light at night in Upland, the Ugly Sweater Run at Omo Mercado",
       "focus": "50% 50%",
       "open": "5–11",
       "callout": "",
       "details": [
         [
           "Run",
-          "at 6:30 · all ages"
+          "at 6PM · all ages"
+        ],
+        [
+          "Toy drive",
+          "· bring a new, unwrapped toy"
+        ],
+        [
+          "Barebells",
+          "protein drinks post-run"
         ],
         [
           "Bar open to public",
           "· Inside Omo 21+"
+        ]
+      ],
+      "start": "2026-12-15T18:00:00-08:00",
+      "end": "2026-12-15T23:00:00-08:00",
+      "description": "TiempOmo Ugly Sweater Run at Omo Mercado in Upland on Tuesday, December 15: 5K community run at 6PM with a toy drive, Barebells protein drinks after, and tacos by Prime Time Tacos."
+    },
+    {
+      "key": "WED",
+      "day": "Wednesday",
+      "date": "12.16",
+      "iso": "2026-12-16",
+      "headline": "Experimental Listening Party",
+      "sub": "DJ set by Miguel Esparza",
+      "subStyle": "mono",
+      "photo": "photos/2026-12-16-experimental-listening-party-miguel-esparza-omo-mercado-upland.jpg",
+      "alt": "Miguel Esparza on the decks, Experimental Listening Party at Omo Mercado in Upland",
+      "focus": "50% 40%",
+      "open": "5–11",
+      "callout": "DJ at 7PM",
+      "details": [
+        [
+          "Food",
+          "by Bern"
+        ],
+        [
+          "Visuals",
+          "by Paul Andrew all night"
+        ],
+        [
+          "Flights",
+          "$20 · $15 Club Omo"
+        ]
+      ],
+      "start": "2026-12-16T19:00:00-08:00",
+      "end": "2026-12-16T23:00:00-08:00",
+      "description": "Experimental Listening Party at Omo Mercado in Upland on Wednesday, December 16: experimental DJ set by Miguel Esparza from 7, visuals by Paul Andrew, food by Bern, and natural wine flights."
+    },
+    {
+      "key": "THU",
+      "day": "Thursday",
+      "date": "12.17",
+      "iso": "2026-12-17",
+      "headline": "Holiday Jazz Night, Part Two",
+      "sub": "Live jazz by Stolen Moments",
+      "subStyle": "lydian",
+      "photo": "photos/2026-12-17-holiday-jazz-night-stolen-moments-omo-mercado-upland.jpg",
+      "alt": "Holiday Jazz Night in the side room at Omo Mercado in Upland, live jazz by Stolen Moments",
+      "focus": "50% 50%",
+      "open": "5–11",
+      "callout": "Jazz at 7PM",
+      "details": [
+        [
+          "Pizza",
+          "by Brasas Pizza"
+        ],
+        [
+          "$10 spritz",
+          "· $8 NA"
+        ]
+      ],
+      "start": "2026-12-17T19:00:00-08:00",
+      "end": "2026-12-17T23:00:00-08:00",
+      "description": "Holiday Jazz Night Part Two at Omo Mercado in Upland on Thursday, December 17: live jazz by Stolen Moments at 7, pizza by Brasas Pizza, and $10 spritz all night."
+    },
+    {
+      "key": "FRI",
+      "day": "Friday",
+      "date": "12.18",
+      "iso": "2026-12-18",
+      "headline": "Naughty or Nice",
+      "sub": "Free Therapy presents",
+      "subStyle": "lydian",
+      "photo": "photos/2026-12-18-free-therapy-naughty-or-nice-omo-mercado-upland.jpg",
+      "alt": "Mika smiling behind the DJ controller, Free Therapy presents Naughty or Nice at Omo Mercado in Upland",
+      "focus": "50% 40%",
+      "open": "7–11",
+      "callout": "Ticketed",
+      "details": [
+        [
+          "Ticketed event",
+          "· tickets at link in bio"
+        ],
+        [
+          "Pizza",
+          "by Bella & Penelope's"
+        ],
+        [
+          "Photobooth",
+          "by Foto Ex Machina"
+        ]
+      ],
+      "start": "2026-12-18T19:00:00-08:00",
+      "end": "2026-12-18T23:00:00-08:00",
+      "description": "Free Therapy presents Naughty or Nice, a ticketed holiday party at Omo Mercado in Upland on Friday, December 18 from 7 to 11, with pizza by Bella & Penelope's and a photobooth by Foto Ex Machina."
+    },
+    {
+      "key": "SAT",
+      "day": "Saturday",
+      "date": "12.19",
+      "iso": "2026-12-19",
+      "headline": "Holiday Release Party",
+      "sub": "Saint Christopher · Powered by PacSun",
+      "subStyle": "mono",
+      "photo": "photos/2026-12-19-saint-christopher-holiday-release-party-pacsun-omo-mercado-upland.jpg",
+      "alt": "Model in a Saint Christopher tee on the green velvet banquette at Omo Mercado in Upland, Holiday Release Party powered by PacSun",
+      "focus": "62% 30%",
+      "open": "6–12",
+      "callout": "Free to public",
+      "details": [
+        [
+          "Special guest DJ",
+          "Bella Ferrada"
         ],
         [
           "Wagyu smash burgers",
           "by Heavy Duty"
         ],
         [
-          "DJ sets",
-          "· Use public parking"
+          "Photobooth",
+          "by Foto Ex Machina"
         ]
       ],
-      "start": "2026-12-08T18:30:00-08:00",
-      "end": "2026-12-08T23:00:00-08:00",
-      "description": "TiempOmo run club at Omo Mercado in Upland on Tuesday, December 8: run at 6:30 with an On Running shoe demo, Wagyu Smash Burgers by Heavy Duty, and DJ sets after."
-    },
-    {
-      "key": "WED",
-      "day": "Wednesday",
-      "date": "12.09",
-      "iso": "2026-12-09",
-      "headline": "Cinema & Flights",
-      "sub": "Batman Returns (1992)",
-      "subStyle": "mono",
-      "photo": "photos/2026-12-09-cinema-and-flights-batman-returns-omo-mercado-upland.jpg",
-      "alt": "Catwoman and the Penguin in Batman Returns (1992), the free movie night at Omo Mercado in Upland",
-      "focus": "50% 50%",
-      "open": "5–11",
-      "callout": "Batman Returns 1992",
-      "details": [
-        [
-          "Cinema",
-          "at 8 · free admission + popcorn"
-        ],
-        [
-          "Flights",
-          "$20 · $15 Club Omo"
-        ],
-        [
-          "Happy hour",
-          "until 6"
-        ]
-      ],
-      "start": "2026-12-09T20:00:00-08:00",
-      "end": "2026-12-09T23:00:00-08:00",
-      "description": "Cinema & Flights at Omo Mercado in Upland on Wednesday, December 9: free screening of Batman Returns (1992) at 8 with free popcorn, natural wine flights $20 or $15 for Club Omo."
-    },
-    {
-      "key": "THU",
-      "day": "Thursday",
-      "date": "12.10",
-      "iso": "2026-12-10",
-      "headline": "Holiday Jazz Night",
-      "sub": "Live jazz by Sweet Honey",
-      "subStyle": "lydian",
-      "photo": "photos/2026-12-10-holiday-jazz-night-sweet-honey-omo-mercado-upland.jpg",
-      "alt": "Holiday Jazz Night in the side room at Omo Mercado in Upland, live jazz by Sweet Honey",
-      "focus": "50% 50%",
-      "open": "5–11",
-      "callout": "Jazz at 7PM",
-      "details": [
-        [
-          "In the side room",
-          "· 7PM"
-        ],
-        [
-          "$10 spritz",
-          "· $8 NA"
-        ],
-        [
-          "BYOF",
-          "· No Food Vendor"
-        ]
-      ],
-      "start": "2026-12-10T19:00:00-08:00",
-      "end": "2026-12-10T23:00:00-08:00",
-      "description": "Holiday Jazz Night at Omo Mercado in Upland on Thursday, December 10: live jazz by Sweet Honey in the side room at 7, $10 spritz all night, BYOF."
-    },
-    {
-      "key": "FRI",
-      "day": "Friday",
-      "date": "12.11",
-      "iso": "2026-12-11",
-      "headline": "Vinyl Set by DJ Papa Trebizo",
-      "sub": "Pizza by Zavalas Pies",
-      "subStyle": "mono",
-      "photo": "photos/2026-12-11-vinyl-set-dj-papa-trebizo-zavalas-pies-omo-mercado-upland.jpg",
-      "alt": "DJ Papa Trebizo on the decks under red light at Omo Mercado in Upland",
-      "focus": "50% 50%",
-      "open": "5–11",
-      "callout": "Vinyl at 7PM",
-      "details": [
-        [
-          "All vinyl",
-          "· from 7"
-        ],
-        [
-          "Happy hour",
-          "until 6"
-        ]
-      ],
-      "start": "2026-12-11T19:00:00-08:00",
-      "end": "2026-12-11T23:00:00-08:00",
-      "description": "Vinyl DJ set by DJ Papa Trebizo at Omo Mercado in Upland on Friday, December 11, starting at 7, with pizza by Zavalas Pies and natural wine at the bar."
-    },
-    {
-      "key": "SAT",
-      "day": "Saturday",
-      "date": "12.12",
-      "iso": "2026-12-12",
-      "headline": "City Pop Night",
-      "sub": "Vinyl set by Phil Mateo",
-      "subStyle": "lydian",
-      "photo": "photos/2026-12-12-city-pop-night-phil-mateo-ryoji-kajikawa-omo-mercado-upland.jpg",
-      "alt": "Phil Mateo behind the turntables with a crate of records, City Pop Night at Omo Mercado in Upland",
-      "focus": "50% 50%",
-      "open": "5–11",
-      "callout": "Vinyl at 7PM",
-      "details": [
-        [
-          "Japanese city pop",
-          "on vinyl"
-        ],
-        [
-          "Yakitori",
-          "by Ryoji Kajikawa"
-        ]
-      ],
-      "start": "2026-12-12T19:00:00-08:00",
-      "end": "2026-12-12T23:00:00-08:00",
-      "description": "City Pop Night at Omo Mercado in Upland on Saturday, December 12: Japanese city pop on vinyl by Phil Mateo from 7, with yakitori by Ryoji Kajikawa."
+      "start": "2026-12-19T18:00:00-08:00",
+      "end": "2026-12-20T00:00:00-08:00",
+      "description": "Saint Christopher Holiday Release Party powered by PacSun at Omo Mercado in Upland on Saturday, December 19 from 6PM to midnight: free to the public, special guest DJ Bella Ferrada, Wagyu smash burgers by Heavy Duty, and a photobooth by Foto Ex Machina."
     }
   ],
   "everyWeek": [
