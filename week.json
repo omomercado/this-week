@@ -1,18 +1,18 @@
 {
-  "week": "2026-12-wk03",
-  "range": "Tue 12.15 – Sat 12.19",
-  "updated": "2026-12-14",
+  "week": "2026-12-wk04",
+  "range": "Tue 12.22 – Sat 12.26",
+  "updated": "2026-12-22",
   "days": [
     {
       "key": "TUE",
       "day": "Tuesday",
-      "date": "12.15",
-      "iso": "2026-12-15",
-      "headline": "TiempOmo Ugly Sweater Run",
-      "sub": "Tacos by Prime Time Tacos",
+      "date": "12.22",
+      "iso": "2026-12-22",
+      "headline": "TiempOmo Santa Run",
+      "sub": "DJ set by Jorge",
       "subStyle": "mono",
-      "photo": "photos/2026-12-15-tiempomo-ugly-sweater-run-toy-drive-omo-mercado-upland.jpg",
-      "alt": "TiempOmo runners crossing under a red light at night in Upland, the Ugly Sweater Run at Omo Mercado",
+      "photo": "photos/2026-12-22-tiempomo-santa-run-omo-mercado-upland.jpg",
+      "alt": "TiempOmo runners in holiday sweaters and Santa hats inside Omo Mercado in Upland after the Tuesday run",
       "focus": "50% 50%",
       "open": "5–11",
       "callout": "",
@@ -22,145 +22,127 @@
           "at 6PM · all ages"
         ],
         [
-          "Toy drive",
-          "· bring a new, unwrapped toy"
-        ],
-        [
-          "Barebells",
-          "protein drinks post-run"
+          "Wagyu Smash Burgers",
+          "by Heavy Duty"
         ],
         [
           "Bar open to public",
           "· Inside Omo 21+"
+        ],
+        [
+          "Use public parking",
+          ""
         ]
       ],
-      "start": "2026-12-15T18:00:00-08:00",
-      "end": "2026-12-15T23:00:00-08:00",
-      "description": "TiempOmo Ugly Sweater Run at Omo Mercado in Upland on Tuesday, December 15: 5K community run at 6PM with a toy drive, Barebells protein drinks after, and tacos by Prime Time Tacos."
+      "start": "2026-12-22T18:00:00-08:00",
+      "end": "2026-12-22T23:00:00-08:00",
+      "description": "TiempOmo Santa Run at Omo Mercado in Upland on Tuesday, December 22: the run starts at 6PM, then a DJ set by Jorge and Wagyu Smash Burgers by Heavy Duty."
     },
     {
       "key": "WED",
       "day": "Wednesday",
-      "date": "12.16",
-      "iso": "2026-12-16",
-      "headline": "Experimental Listening Party",
-      "sub": "DJ set by Miguel Esparza",
+      "date": "12.23",
+      "iso": "2026-12-23",
+      "headline": "Holiday Market",
+      "sub": "Tacos by Tacos Tenoch",
       "subStyle": "mono",
-      "photo": "photos/2026-12-16-experimental-listening-party-miguel-esparza-omo-mercado-upland.jpg",
-      "alt": "Miguel Esparza on the decks, Experimental Listening Party at Omo Mercado in Upland",
-      "focus": "50% 40%",
+      "photo": "photos/2026-12-23-holiday-market-omo-mercado-upland.jpg",
+      "alt": "Holiday Market at Omo Mercado in Upland, Wednesday December 23, starting at 7PM with 8+ vendors",
+      "focus": "50% 50%",
       "open": "5–11",
-      "callout": "DJ at 7PM",
+      "callout": "Starts at 7PM",
       "details": [
         [
-          "Food",
-          "by Bern"
+          "8+ vendors",
+          "· vintage, art, and baked goods"
         ],
         [
-          "Visuals",
-          "by Paul Andrew all night"
-        ],
-        [
-          "Flights",
-          "$20 · $15 Club Omo"
+          "Doors open",
+          "at 5 · Happy hour until 6"
         ]
       ],
-      "start": "2026-12-16T19:00:00-08:00",
-      "end": "2026-12-16T23:00:00-08:00",
-      "description": "Experimental Listening Party at Omo Mercado in Upland on Wednesday, December 16: experimental DJ set by Miguel Esparza from 7, visuals by Paul Andrew, food by Bern, and natural wine flights."
+      "start": "2026-12-23T19:00:00-08:00",
+      "end": "2026-12-23T23:00:00-08:00",
+      "description": "Holiday Market at Omo Mercado in Upland on Wednesday, December 23, starting at 7PM: 8+ vendors with vintage, art, and baked goods, plus tacos by Tacos Tenoch, natural wine, and beer."
     },
     {
       "key": "THU",
       "day": "Thursday",
-      "date": "12.17",
-      "iso": "2026-12-17",
-      "headline": "Holiday Jazz Night, Part Two",
-      "sub": "Live jazz by Stolen Moments",
-      "subStyle": "lydian",
-      "photo": "photos/2026-12-17-holiday-jazz-night-stolen-moments-omo-mercado-upland.jpg",
-      "alt": "Holiday Jazz Night in the side room at Omo Mercado in Upland, live jazz by Stolen Moments",
-      "focus": "50% 50%",
-      "open": "5–11",
-      "callout": "Jazz at 7PM",
+      "date": "12.24",
+      "iso": "2026-12-24",
+      "headline": "Closed for Christmas",
+      "sub": "Thu 12.24 · Fri 12.25",
+      "subStyle": "mono",
+      "photo": "photos/2026-12-24-closed-for-christmas-omo-mercado-upland.jpg",
+      "alt": "Omo Mercado in Upland is closed for Christmas on December 24 and 25",
+      "focus": "50% 30%",
+      "open": "",
+      "callout": "Closed",
       "details": [
         [
-          "Pizza",
-          "by Brasas Pizza"
-        ],
-        [
-          "$10 spritz",
-          "· $8 NA"
+          "Back Saturday",
+          "for the Holiday After Party"
         ]
       ],
-      "start": "2026-12-17T19:00:00-08:00",
-      "end": "2026-12-17T23:00:00-08:00",
-      "description": "Holiday Jazz Night Part Two at Omo Mercado in Upland on Thursday, December 17: live jazz by Stolen Moments at 7, pizza by Brasas Pizza, and $10 spritz all night."
+      "start": "2026-12-24T17:00:00-08:00",
+      "end": "2026-12-24T23:00:00-08:00",
+      "description": "Omo Mercado in Upland is closed Thursday, December 24 and Friday, December 25 for Christmas. Back Saturday for the Holiday After Party.",
+      "status": "cancelled"
     },
     {
       "key": "FRI",
       "day": "Friday",
-      "date": "12.18",
-      "iso": "2026-12-18",
-      "headline": "Naughty or Nice",
-      "sub": "Free Therapy presents",
-      "subStyle": "lydian",
-      "photo": "photos/2026-12-18-free-therapy-naughty-or-nice-omo-mercado-upland.jpg",
-      "alt": "Mika smiling behind the DJ controller, Free Therapy presents Naughty or Nice at Omo Mercado in Upland",
-      "focus": "50% 40%",
-      "open": "7–11",
-      "callout": "Ticketed",
+      "date": "12.25",
+      "iso": "2026-12-25",
+      "headline": "Closed for Christmas",
+      "sub": "Merry Christmas from Omo",
+      "subStyle": "mono",
+      "photo": "photos/2026-12-24-closed-for-christmas-omo-mercado-upland.jpg",
+      "alt": "Omo Mercado in Upland is closed for Christmas on December 25",
+      "focus": "50% 30%",
+      "open": "",
+      "callout": "Closed",
       "details": [
         [
-          "Ticketed event",
-          "· tickets on Posh"
-        ],
-        [
-          "Pizza",
-          "by Bella & Penelope's"
-        ],
-        [
-          "Photobooth",
-          "by Foto Ex Machina"
+          "Back Saturday",
+          "for the Holiday After Party"
         ]
       ],
-      "start": "2026-12-18T19:00:00-08:00",
-      "end": "2026-12-18T23:00:00-08:00",
-      "description": "Free Therapy presents Naughty or Nice, a ticketed holiday party at Omo Mercado in Upland on Friday, December 18 from 7 to 11, with pizza by Bella & Penelope's and a photobooth by Foto Ex Machina.",
-      "link": {
-        "url": "https://posh.vip/e/free-therapy-presents-naughty-or-nice-inland-empire",
-        "label": "Get Tickets"
-      }
+      "start": "2026-12-25T17:00:00-08:00",
+      "end": "2026-12-25T23:00:00-08:00",
+      "description": "Omo Mercado in Upland is closed Friday, December 25 for Christmas. Back Saturday for the Holiday After Party.",
+      "status": "cancelled"
     },
     {
       "key": "SAT",
       "day": "Saturday",
-      "date": "12.19",
-      "iso": "2026-12-19",
-      "headline": "Holiday Release Party",
-      "sub": "Saint Christopher · Powered by PacSun",
+      "date": "12.26",
+      "iso": "2026-12-26",
+      "headline": "Holiday After Party",
+      "sub": "A regift swap",
       "subStyle": "mono",
-      "photo": "photos/2026-12-19-saint-christopher-holiday-release-party-pacsun-omo-mercado-upland.jpg",
-      "alt": "Model in a Saint Christopher tee on the green velvet banquette at Omo Mercado in Upland, Holiday Release Party powered by PacSun",
-      "focus": "62% 30%",
-      "open": "6–12",
-      "callout": "Free to public",
+      "photo": "photos/2026-12-26-holiday-after-party-omo-mercado-upland.jpg",
+      "alt": "Omo's Holiday After Party at Omo Mercado in Upland, Saturday December 26, 6 to 11PM, with a regift swap",
+      "focus": "50% 50%",
+      "open": "6–11",
+      "callout": "",
       "details": [
         [
-          "Special guest DJ",
-          "Bella Ferrada"
+          "Drop off",
+          "a gift at 6 · Swap at 8:30"
         ],
         [
-          "Wagyu smash burgers",
-          "by Heavy Duty"
-        ],
-        [
-          "Photobooth",
+          "Photo booth",
           "by Foto Ex Machina"
+        ],
+        [
+          "Natural wine",
+          "· Beer · Natural rhythms"
         ]
       ],
-      "start": "2026-12-19T18:00:00-08:00",
-      "end": "2026-12-20T00:00:00-08:00",
-      "description": "Saint Christopher Holiday Release Party powered by PacSun at Omo Mercado in Upland on Saturday, December 19 from 6PM to midnight: free to the public, special guest DJ Bella Ferrada, Wagyu smash burgers by Heavy Duty, and a photobooth by Foto Ex Machina."
+      "start": "2026-12-26T18:00:00-08:00",
+      "end": "2026-12-26T23:00:00-08:00",
+      "description": "Omo's Holiday After Party at Omo Mercado in Upland on Saturday, December 26 from 6 to 11PM: a regift swap (drop off at 6, swap at 8:30), natural wine, beer, music, and a photo booth by Foto Ex Machina."
     }
   ],
   "everyWeek": [
