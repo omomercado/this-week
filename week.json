@@ -46,8 +46,12 @@
       "alt": "A packed room singing along at Slow Down at Omo Mercado in Upland under paper lanterns and a disco ball",
       "focus": "50% 50%",
       "open": "7–11",
-      "callout": "Ticketed",
+      "callout": "Sold out",
       "details": [
+        [
+          "Ticketed event",
+          "· Sold out"
+        ],
         [
           "Pizza",
           "by Zavalas Pies"
@@ -59,7 +63,7 @@
       ],
       "start": "2026-12-30T19:00:00-08:00",
       "end": "2026-12-30T23:00:00-08:00",
-      "description": "Slow Down, Pre-NYE Edition, a ticketed R&B night hosted by DJ Erok at Omo Mercado in Upland on Wednesday, December 30 from 7 to 11, with pizza by Zavalas Pies and a photobooth by Foto Ex Machina."
+      "description": "Slow Down, Pre-NYE Edition, a ticketed R&B night hosted by DJ Erok at Omo Mercado in Upland on Wednesday, December 30 from 7 to 11, is sold out. Pizza by Zavalas Pies and a photobooth by Foto Ex Machina."
     },
     {
       "key": "THU",
