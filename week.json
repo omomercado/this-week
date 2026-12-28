@@ -1,29 +1,25 @@
 {
-  "week": "2026-12-wk04",
-  "range": "Tue 12.22 – Sat 12.26",
-  "updated": "2026-12-22",
+  "week": "2026-12-wk05",
+  "range": "Tue 12.29 – Sat 1.02",
+  "updated": "2026-12-28",
   "days": [
     {
       "key": "TUE",
       "day": "Tuesday",
-      "date": "12.22",
-      "iso": "2026-12-22",
-      "headline": "TiempOmo Santa Run",
-      "sub": "DJ set by Jorge",
+      "date": "12.29",
+      "iso": "2026-12-29",
+      "headline": "TiempOmo End of Year Run",
+      "sub": "Pizza by Il Piacere Pizza",
       "subStyle": "mono",
-      "photo": "photos/2026-12-22-tiempomo-santa-run-omo-mercado-upland.jpg",
-      "alt": "TiempOmo runners in holiday sweaters and Santa hats inside Omo Mercado in Upland after the Tuesday run",
-      "focus": "50% 50%",
+      "photo": "photos/2026-12-29-tiempomo-end-of-year-run-omo-mercado-upland.jpg",
+      "alt": "DJ Jorge on the decks inside Omo Mercado in Upland for the TiempOmo End of Year Run",
+      "focus": "50% 30%",
       "open": "5–11",
       "callout": "",
       "details": [
         [
           "Run",
-          "at 6PM · all ages"
-        ],
-        [
-          "Wagyu Smash Burgers",
-          "by Heavy Duty"
+          "at 6:30 · DJ set by Jorge"
         ],
         [
           "Bar open to public",
@@ -34,115 +30,111 @@
           ""
         ]
       ],
-      "start": "2026-12-22T18:00:00-08:00",
-      "end": "2026-12-22T23:00:00-08:00",
-      "description": "TiempOmo Santa Run at Omo Mercado in Upland on Tuesday, December 22: the run starts at 6PM, then a DJ set by Jorge and Wagyu Smash Burgers by Heavy Duty."
+      "start": "2026-12-29T18:30:00-08:00",
+      "end": "2026-12-29T23:00:00-08:00",
+      "description": "The TiempOmo End of Year Run heads out from Omo Mercado in Upland on Tuesday, December 29 at 6:30PM, with a DJ set by Jorge and pizza by Il Piacere Pizza after the run."
     },
     {
       "key": "WED",
       "day": "Wednesday",
-      "date": "12.23",
-      "iso": "2026-12-23",
-      "headline": "Holiday Market",
-      "sub": "Tacos by Tacos Tenoch",
+      "date": "12.30",
+      "iso": "2026-12-30",
+      "headline": "Slow Down · Pre-NYE Edition",
+      "sub": "Hosted by DJ Erok",
       "subStyle": "mono",
-      "photo": "photos/2026-12-23-holiday-market-omo-mercado-upland.jpg",
-      "alt": "Holiday Market at Omo Mercado in Upland, Wednesday December 23, starting at 7PM with 8+ vendors",
+      "photo": "photos/2026-12-30-slow-down-pre-nye-omo-mercado-upland.jpg",
+      "alt": "A packed room singing along at Slow Down at Omo Mercado in Upland under paper lanterns and a disco ball",
       "focus": "50% 50%",
-      "open": "5–11",
-      "callout": "Starts at 7PM",
+      "open": "7–11",
+      "callout": "Ticketed",
       "details": [
         [
-          "8+ vendors",
-          "· vintage, art, and baked goods"
+          "Pizza",
+          "by Zavalas Pies"
         ],
         [
-          "Doors open",
-          "at 5 · Happy hour until 6"
+          "Photobooth",
+          "by Foto Ex Machina"
         ]
       ],
-      "start": "2026-12-23T19:00:00-08:00",
-      "end": "2026-12-23T23:00:00-08:00",
-      "description": "Holiday Market at Omo Mercado in Upland on Wednesday, December 23, starting at 7PM: 8+ vendors with vintage, art, and baked goods, plus tacos by Tacos Tenoch, natural wine, and beer."
+      "start": "2026-12-30T19:00:00-08:00",
+      "end": "2026-12-30T23:00:00-08:00",
+      "description": "Slow Down, Pre-NYE Edition, a ticketed R&B night hosted by DJ Erok at Omo Mercado in Upland on Wednesday, December 30 from 7 to 11, with pizza by Zavalas Pies and a photobooth by Foto Ex Machina."
     },
     {
       "key": "THU",
       "day": "Thursday",
-      "date": "12.24",
-      "iso": "2026-12-24",
-      "headline": "Closed for Christmas",
-      "sub": "Thu 12.24 · Fri 12.25",
+      "date": "12.31",
+      "iso": "2026-12-31",
+      "headline": "Closed for New Year's",
+      "sub": "Thu 12.31 · Fri 1.01",
       "subStyle": "mono",
-      "photo": "photos/2026-12-24-closed-for-christmas-omo-mercado-upland.jpg",
-      "alt": "Omo Mercado in Upland is closed for Christmas on December 24 and 25",
-      "focus": "50% 30%",
-      "open": "Sat 6–11",
+      "photo": "photos/2026-12-31-closed-for-new-years-omo-mercado-upland.jpg",
+      "alt": "Afternoon light and shadow across the floor at Omo Mercado in Upland, closed for New Year's",
+      "focus": "50% 50%",
+      "open": "Sat 5–11",
       "callout": "Closed",
       "details": [
         [
           "Back Saturday",
-          "for the Holiday After Party"
+          "for OMO°FM · See you in 2027"
         ]
       ],
-      "start": "2026-12-24T17:00:00-08:00",
-      "end": "2026-12-24T23:00:00-08:00",
-      "description": "Omo Mercado in Upland is closed Thursday, December 24 and Friday, December 25 for Christmas. Back Saturday for the Holiday After Party.",
+      "start": "2026-12-31T17:00:00-08:00",
+      "end": "2026-12-31T23:00:00-08:00",
+      "description": "Omo Mercado in Upland is closed Thursday, December 31 and Friday, January 1 for New Year's. Back Saturday for OMO°FM.",
       "status": "cancelled"
     },
     {
       "key": "FRI",
       "day": "Friday",
-      "date": "12.25",
-      "iso": "2026-12-25",
-      "headline": "Closed for Christmas",
-      "sub": "Merry Christmas from Omo",
+      "date": "1.01",
+      "iso": "2027-01-01",
+      "headline": "Closed for New Year's",
+      "sub": "Thu 12.31 · Fri 1.01",
       "subStyle": "mono",
-      "photo": "photos/2026-12-24-closed-for-christmas-omo-mercado-upland.jpg",
-      "alt": "Omo Mercado in Upland is closed for Christmas on December 25",
-      "focus": "50% 30%",
-      "open": "Sat 6–11",
+      "photo": "photos/2026-12-31-closed-for-new-years-omo-mercado-upland.jpg",
+      "alt": "Afternoon light and shadow across the floor at Omo Mercado in Upland, closed for New Year's",
+      "focus": "50% 50%",
+      "open": "Sat 5–11",
       "callout": "Closed",
       "details": [
         [
           "Back Saturday",
-          "for the Holiday After Party"
+          "for OMO°FM · See you in 2027"
         ]
       ],
-      "start": "2026-12-25T17:00:00-08:00",
-      "end": "2026-12-25T23:00:00-08:00",
-      "description": "Omo Mercado in Upland is closed Friday, December 25 for Christmas. Back Saturday for the Holiday After Party.",
+      "start": "2027-01-01T17:00:00-08:00",
+      "end": "2027-01-01T23:00:00-08:00",
+      "description": "Omo Mercado in Upland is closed Thursday, December 31 and Friday, January 1 for New Year's. Back Saturday for OMO°FM.",
       "status": "cancelled"
     },
     {
       "key": "SAT",
       "day": "Saturday",
-      "date": "12.26",
-      "iso": "2026-12-26",
-      "headline": "Holiday After Party",
-      "sub": "A regift swap",
+      "date": "1.02",
+      "iso": "2027-01-02",
+      "headline": "Cigarettes After Sex",
+      "sub": "OMO°FM Presents",
       "subStyle": "mono",
-      "photo": "photos/2026-12-26-holiday-after-party-omo-mercado-upland.jpg",
-      "alt": "Omo's Holiday After Party at Omo Mercado in Upland, Saturday December 26, 6 to 11PM, with a regift swap",
-      "focus": "50% 50%",
-      "open": "6–11",
+      "photo": "photos/2027-01-02-omo-fm-cigarettes-after-sex-omo-mercado-upland.jpg",
+      "alt": "Cigarettes After Sex black and white band portrait for OMO°FM Presents at Omo Mercado in Upland",
+      "focus": "50% 30%",
+      "open": "5–11",
       "callout": "",
       "details": [
         [
-          "Drop off",
-          "a gift at 6 · Swap at 8:30"
+          "House-curated playlist",
+          "starts at 6"
         ],
         [
-          "Photo booth",
-          "by Foto Ex Machina"
-        ],
-        [
-          "Natural wine",
-          "· Beer · Natural rhythms"
+          "BYOF",
+          "· Bring your own food"
         ]
       ],
-      "start": "2026-12-26T18:00:00-08:00",
-      "end": "2026-12-26T23:00:00-08:00",
-      "description": "Omo's Holiday After Party at Omo Mercado in Upland on Saturday, December 26 from 6 to 11PM: a regift swap (drop off at 6, swap at 8:30), natural wine, beer, music, and a photo booth by Foto Ex Machina."
+      "start": "2027-01-02T18:00:00-08:00",
+      "end": "2027-01-02T23:00:00-08:00",
+      "description": "OMO°FM Presents Cigarettes After Sex at Omo Mercado in Upland on Saturday, January 2: a house-curated Cigarettes After Sex playlist starting at 6, natural wine, and beer. Bring your own food."
     }
   ],
   "everyWeek": [
