@@ -409,6 +409,10 @@
       document.head.appendChild(st);
     }
 
+    // Paint the host Squarespace section sage so grid slack under the block never shows as a light band.
+    var host = root.closest && root.closest('section.page-section');
+    if (host) { host.style.backgroundColor = '#616C63'; var hb = host.querySelector('.section-background'); if (hb) hb.style.backgroundColor = '#616C63'; }
+
     var bust = Math.floor(Date.now() / 300000); // refresh at most every 5 min
     fetch(BASE + 'week.json?v=' + bust, { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
