@@ -1,7 +1,7 @@
 {
   "week": "2026-12-wk05",
   "range": "Tue 12.29 – Sat 1.02",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "days": [
     {
       "key": "TUE",
@@ -49,21 +49,21 @@
       "callout": "4 glasses $20",
       "details": [
         [
-          "Wine flights",
-          "all night"
-        ],
-        [
-          "Open to all",
+          "DJ set by Jorge",
           ""
         ],
         [
-          "BYOF",
-          "· Bring your own food"
+          "Zavalas Pies",
+          "· Out on the patio"
+        ],
+        [
+          "Wine flights",
+          "all night · Open to all"
         ]
       ],
       "start": "2026-12-30T19:00:00-08:00",
       "end": "2026-12-30T23:00:00-08:00",
-      "description": "Omo Mercado in Upland is open as normal on Wednesday, December 30 from 7 to 11, with natural wine flights all night, four glasses for $20. The Slow Down private event has been relocated. Open to all, BYOF, Ages 21+."
+      "description": "Omo Mercado in Upland is open to the public on Wednesday, December 30 with modified hours, 7 to 11: a DJ set by Jorge, pizza by Zavalas Pies on the patio, and natural wine flights all night, four glasses for $20. The Slow Down private event has been relocated. Ages 21+."
     },
     {
       "key": "THU",
